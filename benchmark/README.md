@@ -4,6 +4,8 @@ Speed and self-consistency checks of torchtomo itself use the library's own
 dependencies. The measured CT-PD and VICTRE pilots additionally use the optional DICOM
 reader and matplotlib. These scripts are separate from the installed library.
 
+If you report results from these scripts, please [cite the TorchTomo paper](../README.md#citation).
+
 | File | What it does |
 | --- | --- |
 | `benchmark_speed.py` | forward, adjoint, and FBP time for every device and backend available |

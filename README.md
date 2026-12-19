@@ -6,6 +6,10 @@
 [![Python](https://img.shields.io/pypi/pyversions/torchtomo)](https://pypi.org/project/torchtomo/)
 [![Tests](https://github.com/itu-biai/torchtomo/actions/workflows/test.yml/badge.svg)](https://github.com/itu-biai/torchtomo/actions/workflows/test.yml)
 [![License](https://img.shields.io/badge/license-CC%20BY--NC%204.0-blue.svg)](LICENSE)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.22915-b31b1b.svg)](https://arxiv.org/abs/2612.22915)
+
+> **Paper:** [TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery](https://arxiv.org/abs/2612.22915),
+> arXiv:2612.22915, 2026. If you use TorchTomo in your research, please [cite the paper](#citation).
 
 TorchTomo provides parallel-beam and flat-detector fan-beam projectors, exact
 discrete adjoints, and filtered backprojection (FBP). Use the same API on **CPU,
@@ -15,7 +19,7 @@ kernels compile at first use with no separate build step.
 
 [Quick start](#quick-start) · [Experimental 3D](#experimental-3d-cone-beam) · [Operators](#operators-and-tensor-shapes) ·
 [Geometry gradients](#learn-the-scan-geometry) · [Backends](#choose-a-backend) ·
-[Benchmarks](#benchmarks-and-examples) · [Implementation notes](docs/advanced.md)
+[Benchmarks](#benchmarks-and-examples) · [Implementation notes](docs/advanced.md) · [Citation](#citation)
 
 ![Shepp–Logan phantom, parallel-beam sinogram, and TorchTomo filtered backprojection](docs/images/reconstruction.png)
 
@@ -283,7 +287,9 @@ optimizer.step()
 This demonstrates one optimization step. For a full centre-of-rotation recovery
 experiment, run [`benchmark/calibrate_geometry.py`](benchmark/calibrate_geometry.py).
 For measured scans and motion correction, see the
-[geometry benchmarks](https://github.com/itu-biai/torchtomo-benchmark/tree/main/geometry).
+[geometry benchmarks](https://github.com/itu-biai/torchtomo-benchmark/tree/main/geometry)
+and the [paper](https://arxiv.org/abs/2612.22915), which evaluates centre-of-rotation
+calibration on seven measured scans and per-view motion recovery in simulation.
 
 Fixed calibrated geometry can be written with `set_pose(...)` and, for fan
 beam, `set_distances(...)`. Pose and distances are saved in the state dict.
@@ -346,6 +352,9 @@ See [`benchmark/README.md`](benchmark/README.md) for details. The companion
 [torchtomo-benchmark](https://github.com/itu-biai/torchtomo-benchmark) repository
 also provides classical, supervised, and self-supervised reconstruction
 pipelines on ellipse phantoms and CT slices, plus measured-scan calibration.
+It holds the scripts and recorded results behind every table and figure of the
+[paper](https://arxiv.org/abs/2612.22915); results from either repository should
+be reported with a [citation](#citation) of the paper.
 
 ## Upgrading existing code
 
@@ -375,6 +384,33 @@ For an operator issue, include your TorchTomo/PyTorch versions, device, dtype,
 geometry, backend, and a minimal reproducible example. CI tests Python 3.10–3.13;
 release publishing is configured in [`.github/workflows/`](.github/workflows).
 
+## Citation
+
+If you use TorchTomo, its operators, or results from
+[torchtomo-benchmark](https://github.com/itu-biai/torchtomo-benchmark) in a
+publication, please cite:
+
+> M. O. Unal, H. Taşkın, M. Ertas, and I. Yildirim, "TorchTomo: Differentiable
+> Scan Geometry for CT Self-Calibration and Motion Recovery," arXiv:2612.22915, 2026.
+
+```bibtex
+@misc{unal2026torchtomo,
+  title         = {{TorchTomo}: Differentiable Scan Geometry for {CT} Self-Calibration and Motion Recovery},
+  author        = {Unal, Mehmet Ozan and Ta{\c{s}}k{\i}n, Hasan and Ertas, Metin and Yildirim, Isa},
+  year          = {2026},
+  eprint        = {2612.22915},
+  archivePrefix = {arXiv},
+  primaryClass  = {eess.IV},
+  doi           = {10.48550/arXiv.2612.22915},
+  url           = {https://arxiv.org/abs/2612.22915}
+}
+```
+
+GitHub's **Cite this repository** button reads the same reference from
+[`CITATION.cff`](CITATION.cff). Please also state the TorchTomo version or commit
+you used, since operator behaviour changes between releases (see
+[Upgrading existing code](#upgrading-existing-code)).
+
 ## License and attribution
 
 Developed by **BIAI Lab**. TorchTomo is licensed under
@@ -382,4 +418,5 @@ Developed by **BIAI Lab**. TorchTomo is licensed under
 Non-commercial use, sharing, and adaptation require attribution. Commercial use
 by third parties requires prior written permission from the authors.
 
-For attribution, link this repository and state the version or commit used.
+Attribution in academic work means [citing the paper](#citation). Elsewhere,
+link this repository and state the version or commit used.
