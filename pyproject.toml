@@ -55,6 +55,7 @@ dev = [
 Homepage = "https://github.com/itu-biai/torchtomo"
 Repository = "https://github.com/itu-biai/torchtomo"
 Issues = "https://github.com/itu-biai/torchtomo/issues"
+Paper = "https://arxiv.org/abs/2612.22915"
 License = "https://creativecommons.org/licenses/by-nc/4.0/"
 
 [tool.setuptools.packages.find]

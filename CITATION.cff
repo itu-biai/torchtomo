@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: >-
+  If you use TorchTomo in your research, please cite the paper given under
+  preferred-citation.
+title: TorchTomo
+abstract: >-
+  Differentiable 2D computed tomography in PyTorch: parallel-beam and fan-beam
+  projectors, exact discrete adjoints, filtered backprojection, and trainable
+  scan geometry, with an experimental 3D cone-beam operator.
+type: software
+authors: &authors
+  - family-names: Unal
+    given-names: Mehmet Ozan
+    affiliation: Istanbul Technical University
+  - family-names: Taşkın
+    given-names: Hasan
+    affiliation: Istanbul Technical University
+  - family-names: Ertas
+    given-names: Metin
+    affiliation: Istanbul Technical University
+  - family-names: Yildirim
+    given-names: Isa
+    affiliation: Istanbul Technical University
+repository-code: https://github.com/itu-biai/torchtomo
+url: https://github.com/itu-biai/torchtomo
+license: CC-BY-NC-4.0
+keywords:
+  - computed tomography
+  - differentiable programming
+  - geometric calibration
+  - motion correction
+  - image reconstruction
+  - PyTorch
+preferred-citation:
+  type: article
+  title: >-
+    TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion
+    Recovery
+  authors: *authors
+  journal: arXiv preprint arXiv:2612.22915
+  year: 2026
+  month: 12
+  doi: 10.48550/arXiv.2612.22915
+  url: https://arxiv.org/abs/2612.22915
