@@ -28,7 +28,7 @@ Generated with TorchTomo’s CPU backend.*
 
 ## Video
 
-[![Play the TorchTomo video](docs/videos/TorchTomo.png)](docs/videos/TorchTomo.mp4)
+[Download the video](docs/videos/TorchTomo.mp4)
 
 A narrated tour (2:38) of geometry calibration, motion recovery, 3D cone beam and
 breast tomosynthesis. Scan data: [FIPS walnut](https://doi.org/10.5281/zenodo.1254206) and
