@@ -28,11 +28,12 @@ Generated with TorchTomo’s CPU backend.*
 
 ## Video
 
-[![Play the TorchTomo video](docs/videos/TorchTomo.png)](docs/videos/TorchTomo.mp4)
+https://github.com/user-attachments/assets/8db26793-a738-4d54-9794-d34b3356c6f6
 
 A narrated tour (2:38) of geometry calibration, motion recovery, 3D cone beam and
 breast tomosynthesis. Scan data: [FIPS walnut](https://doi.org/10.5281/zenodo.1254206) and
 [HTC 2022](https://doi.org/10.5281/zenodo.6984868) (CC BY 4.0), and the TCIA VICTRE trial (CC BY 3.0).
+[Download the MP4](docs/videos/TorchTomo.mp4).
 
 ## Why TorchTomo?
 

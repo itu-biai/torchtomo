@@ -41,7 +41,6 @@ Thumbs.db
 *.jpg
 *.jpeg
 !docs/images/reconstruction.png
-!docs/videos/TorchTomo.png
 status.md
 
 benchmark/*/results/
