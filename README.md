@@ -33,7 +33,6 @@ https://github.com/user-attachments/assets/cc2e8296-3fed-47bb-a05b-a0eb6e7a007b
 A narrated tour (2:46) of geometry calibration, motion recovery, 3D cone beam and
 breast tomosynthesis. Scan data: [FIPS walnut](https://doi.org/10.5281/zenodo.1254206) and
 [HTC 2022](https://doi.org/10.5281/zenodo.6984868) (CC BY 4.0), and the TCIA VICTRE trial (CC BY 3.0).
-[Download the MP4](docs/videos/TorchTomo.mp4).
 
 ## Why TorchTomo?
 
